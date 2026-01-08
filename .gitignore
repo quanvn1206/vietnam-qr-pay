@@ -1,0 +1,30 @@
+# Composer
+/vendor/
+composer.lock
+
+# PHP
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.phpunit.result.cache
+
+# Examples output
+examples/*.png
+examples/*.jpg
+examples/*.svg
+examples/qr-code.*
+
+# Build
+/build/
+/dist/

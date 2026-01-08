@@ -1,0 +1,23 @@
+{
+    "name": "vietnam-qr-pay/laravel",
+    "description": "Encode/Decode VietQR and VNPAY-QR for PHP/Laravel",
+    "type": "library",
+    "keywords": ["vietqr", "vnpayqr", "napas", "qr-code", "laravel", "php", "payment"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Your Name",
+            "email": "your.email@example.com"
+        }
+    ],
+    "require": {
+        "php": "^7.2 || ^8.0",
+        "chillerlan/php-qrcode": "^3.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "VietnamQRPay\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}
