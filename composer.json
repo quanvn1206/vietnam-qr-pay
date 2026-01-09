@@ -4,10 +4,11 @@
     "type": "library",
     "keywords": ["vietqr", "vnpayqr", "napas", "qr-code", "laravel", "php", "payment"],
     "license": "MIT",
+    "homepage": "https://github.com/quanvn1206/vietnam-qr-pay",
     "authors": [
         {
-            "name": "Your Name",
-            "email": "your.email@example.com"
+            "name": "Quan Vu",
+            "email": ""
         }
     ],
     "require": {
